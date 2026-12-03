@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="AAAI 2027 tutorial on local differential privacy, inference attacks, poisoning, and statistical privacy auditing. Presented by Héber H. Arcolezi and Sébastien Gambs.">
+  <meta name="theme-color" content="#142d45">
+  <meta property="og:title" content="Local Differential Privacy for Trustworthy AI · AAAI 2027">
+  <meta property="og:description" content="Inference Attacks, Poisoning, and Auditing. A half-day tutorial with a guided Jupyter demonstration in Montréal.">
+  <meta property="og:type" content="website">
+  <title>Local Differential Privacy for Trustworthy AI | AAAI 2027</title>
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script src="assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="LDP tutorial home"><span class="brand-name">LDP <span class="brand-divider">/</span> Trustworthy AI</span><span class="brand-edition">AAAI 2027</span></a>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="navigation" hidden>Menu</button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#overview">Overview</a><a href="#program">Program</a><a href="#materials">Materials</a><a href="#speakers">Speakers</a><a href="#reading">Reading</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="page-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">AAAI 2027 · Tutorial TH12</p>
+          <h1 id="page-title">Local Differential Privacy <span>for Trustworthy AI</span></h1>
+          <p class="hero-subtitle">Inference Attacks, Poisoning, and Auditing</p>
+          <p class="hero-description">Understand what locally privatized data reveals, how malicious contributions affect it, and how to evaluate privacy claims.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#program">Explore the program</a><a class="button button-secondary" href="#materials">Teaching materials</a></div>
+        </div>
+        <aside class="event-panel" aria-label="Tutorial details">
+          <p class="panel-label">Meet us in Montréal</p>
+          <p class="event-date"><time datetime="2027-02-16">16 February <span>2027</span></time></p>
+          <dl class="event-details">
+            <div><dt>Session</dt><dd>Tuesday morning · Half day</dd></div>
+            <div><dt>Location</dt><dd>Montréal, Canada</dd></div>
+            <div><dt>Start time &amp; room</dt><dd>To be announced</dd></div>
+          </dl>
+          <div class="panel-presenters"><p>Presented by</p><a href="#heber">Héber H. Arcolezi <span>ÉTS Montréal</span></a><a href="#sebastien">Sébastien Gambs <span>UQAM</span></a></div>
+          <a class="panel-link" href="https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/">Official AAAI schedule</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section container overview-grid" id="overview" aria-labelledby="overview-heading">
+      <div class="section-intro"><p class="eyebrow">About the tutorial</p><h2 id="overview-heading">From privacy guarantees to practical evaluation.</h2><p>For AI researchers, graduate students, and practitioners working with sensitive data.</p></div>
+      <div class="prose">
+        <p>Local differential privacy (LDP) enables data collection without requiring users to disclose their raw inputs to the collector. Its deployment raises questions about sensitive inference, implementation correctness, and resilience to malicious contributions.</p>
+        <p>This half-day tutorial introduces the formal guarantee of LDP and methods for estimating category frequencies and numerical means from privatized reports. We examine how protected inputs, auxiliary information, repeated collection, and adversarial capabilities shape an evaluation.</p>
+        <p>Guided examples on public tabular data and a complementary image case study connect these concepts to AI applications. Participants will learn to specify threat models, interpret empirical evidence, and assess defenses alongside their assumptions and utility costs.</p>
+      </div>
+    </section>
+
+    <section class="topics-section" aria-label="Core tutorial topics">
+      <div class="container topics-grid">
+        <article><h3>Inference attacks</h3><p>Measure what an adversary learns from privatized reports beyond what background information already reveals.</p></article>
+        <article><h3>Poisoning attacks</h3><p>Examine how malicious contributions distort aggregate statistics and how defenses affect honest participants.</p></article>
+        <article><h3>Privacy auditing</h3><p>Use statistical tests to investigate whether an implementation exceeds its claimed privacy budget.</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="program" aria-labelledby="program-heading">
+      <div class="section-heading"><div><p class="eyebrow">Tuesday, 16 February 2027</p><h2 id="program-heading">The program</h2></div><p class="section-note">210 minutes of instruction and discussion<br><span>Plus a 30-minute break</span></p></div>
+      <p class="program-note">Proposed agenda. Times below are relative to the start of the tutorial. The morning start time will be confirmed by AAAI.</p>
+      <div class="schedule-scroll" role="region" aria-label="Tutorial schedule" tabindex="0">
+        <table class="schedule">
+          <caption class="sr-only">Proposed tutorial schedule with elapsed times and presenters</caption>
+          <thead><tr><th scope="col">Elapsed time</th><th scope="col">Session</th><th scope="col">Presenter</th></tr></thead>
+          <tbody>
+            <tr><td>00:00–00:40</td><td><strong>Foundations and estimation</strong><span>LDP guarantees, protected inputs, frequency and mean estimation</span></td><td>Héber H. Arcolezi</td></tr>
+            <tr><td>00:40–01:10</td><td><strong>Inference attacks and privacy risk</strong><span>Auxiliary information, repeated reports, and meaningful baselines</span></td><td>Héber H. Arcolezi</td></tr>
+            <tr><td>01:10–01:30</td><td><strong>Poisoning attacks and integrity</strong><span>Malicious reports, attacker budgets, and estimation error</span></td><td>Sébastien Gambs</td></tr>
+            <tr class="break-row"><td>01:30–02:00</td><td><strong>Break</strong></td><td></td></tr>
+            <tr><td>02:00–02:30</td><td><strong>Statistical privacy auditing</strong><span>Distinguishability, confidence bounds, and implementation testing</span></td><td>Sébastien Gambs</td></tr>
+            <tr><td>02:30–03:00</td><td><strong>Defenses and trade-offs</strong><span>Privacy budgets, report validation, robust aggregation, and utility</span></td><td>Héber H. Arcolezi</td></tr>
+            <tr><td>03:00–03:10</td><td><strong>Image case study</strong><span>LDP-Slicing, image representations, and the protected unit</span></td><td>Héber H. Arcolezi</td></tr>
+            <tr class="practical-row"><td>03:10–03:50</td><td><strong>Guided Jupyter demonstration</strong><span>Worked examples connecting estimation, attacks, and auditing</span></td><td>Both presenters</td></tr>
+            <tr><td>03:50–04:00</td><td><strong>Discussion and research directions</strong></td><td>Both presenters</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="materials-section" id="materials" aria-labelledby="materials-heading">
+      <div class="container materials-grid">
+        <div><p class="eyebrow">Learn by evaluating</p><h2 id="materials-heading">Bring your curiosity.<br>A laptop is optional.</h2><p>Follow the projected walkthrough or run the prepared Jupyter notebooks on your own laptop. The practical session is designed for CPU execution, with precomputed outputs for the image case study.</p><p class="materials-software">Python · NumPy · SciPy · pandas · scikit-learn</p></div>
+        <div class="resource-list" aria-label="Teaching material availability">
+          <div class="resource"><div><h3>Lecture slides</h3><p>Foundations, attacks, auditing, and defenses</p></div><span class="resource-status">Forthcoming</span></div>
+          <div class="resource"><div><h3>Jupyter notebooks</h3><p>Code, installation guide, and executed examples</p></div><span class="resource-status">Forthcoming</span></div>
+          <div class="resource"><div><h3>Evaluation worksheet</h3><p>Threat models, metrics, and statistical uncertainty</p></div><span class="resource-status">Forthcoming</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container preparation-grid" aria-labelledby="preparation-heading">
+      <div><p class="eyebrow">Before you join</p><h2 id="preparation-heading">Prerequisites</h2></div>
+      <div class="prose"><p>Basic probability, conditional distributions, and familiarity with supervised learning evaluation will help you follow the tutorial. We introduce differential privacy, hypothesis testing, and confidence bounds as needed.</p><p>Python and Jupyter familiarity is useful if you choose to run the notebooks. All exercises will also be explained in the guided walkthrough.</p></div>
+    </section>
+
+    <section class="speakers-section" id="speakers" aria-labelledby="speakers-heading">
+      <div class="container"><p class="eyebrow">Your presenters</p><h2 id="speakers-heading">Speakers</h2>
+        <div class="speakers-grid">
+          <article class="speaker" id="heber"><img src="assets/heber-arcolezi.png" alt="Héber H. Arcolezi" width="898" height="1024" loading="lazy"><div><h3>Héber H. Arcolezi</h3><p class="speaker-affiliation">ÉTS Montréal</p><p class="speaker-bio">Héber H. Arcolezi is an Assistant Professor at ÉTS Montréal, where he co-leads the Trustworthy Information Systems Lab. His research addresses privacy, fairness, and explainability in responsible AI. He designs local differential privacy mechanisms, develops privacy auditing methods, and studies how AI agents access and disclose personal information.</p><div class="speaker-links"><a href="https://hharcolezi.github.io/">Website</a><a href="https://tisl-lab.github.io/">TISL Lab</a><a href="mailto:heber.hwang-arcolezi@etsmtl.ca">Email</a></div></div></article>
+          <article class="speaker" id="sebastien"><img src="assets/sebastien-gambs.jpeg" alt="Sébastien Gambs" width="270" height="360" loading="lazy"><div><h3>Sébastien Gambs</h3><p class="speaker-affiliation">Université du Québec à Montréal</p><p class="speaker-bio">Sébastien Gambs is a Full Professor of Computer Science at the Université du Québec à Montréal and holds the Canada Research Chair in Privacy-Preserving and Ethical Analysis of Big Data. His research spans location privacy, inference risks, and the empirical auditing of differential privacy.</p><div class="speaker-links"><a href="https://professeurs.uqam.ca/professeur/gambs.sebastien/">University profile</a><a href="mailto:gambs.sebastien@uqam.ca">Email</a></div></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container reading-grid" id="reading" aria-labelledby="reading-heading">
+      <div><p class="eyebrow">Explore the literature</p><h2 id="reading-heading">Selected reading</h2><p class="reading-intro">A starting point for the attacks and auditing methods covered in the tutorial.</p></div>
+      <div class="reading-list">
+        <article><p class="reference-venue">PoPETs 2024</p><h3><a href="https://doi.org/10.56553/popets-2024-0110">Revealing the True Cost of Locally Differentially Private Protocols: An Auditing Perspective</a></h3><p>Héber H. Arcolezi and Sébastien Gambs</p></article>
+        <article><p class="reference-venue">PVLDB 2023</p><h3><a href="https://doi.org/10.14778/3579075.3579086">On the Risks of Collecting Multidimensional Data Under Local Differential Privacy</a></h3><p>Héber H. Arcolezi, Sébastien Gambs, Jean-François Couchot, and Catuscia Palamidessi</p></article>
+        <article><p class="reference-venue">USENIX Security 2021</p><h3><a href="https://www.usenix.org/conference/usenixsecurity21/presentation/cao-xiaoyu">Data Poisoning Attacks to Local Differential Privacy Protocols</a></h3><p>Xiaoyu Cao, Jinyuan Jia, and Neil Zhenqiang Gong</p></article>
+        <article><p class="reference-venue">USENIX Security 2023</p><h3><a href="https://www.usenix.org/conference/usenixsecurity23/presentation/li-xiaoguang">Fine-grained Poisoning Attack to Local Differential Privacy Protocols for Mean and Variance Estimation</a></h3><p>Xiaoguang Li, Ninghui Li, Wenhai Sun, Neil Zhenqiang Gong, and Hui Li</p></article>
+      </div>
+    </section>
+    <section class="contact-section"><div class="container contact-inner"><div><h2>Join us at AAAI 2027</h2><p>Registration is managed through the conference. For questions about the tutorial, contact either presenter.</p></div><a class="button button-primary" href="https://aaai.org/conference/aaai/aaai-27/tutorial-and-lab-forum/">AAAI tutorial information</a></div></section>
+  </main>
+  <footer><div class="container footer-inner"><p>Local Differential Privacy for Trustworthy AI</p><p>AAAI 2027 · Montréal</p><a href="#top">Back to top</a></div></footer>
+</body>
+</html>
